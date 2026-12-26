@@ -1,0 +1,10 @@
+# e2e-evidence-demo verification log
+timestamp_utc: 2026-12-26T09:04:16Z
+commit_head: 28620b1dea62314292219550e0c1ecca61a391ee
+
+$ node --check scripts/e2e-evidence-demo.mjs
+exit_code: 0
+
+$ node scripts/e2e-evidence-demo.mjs
+{"name":"pubg-web-core","version":"0.1.0"}
+exit_code: 0
