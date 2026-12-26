@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "pr-evidence",
+  "generatedAt": "2026-12-26T09:04:34.039Z",
+  "commit": "dc18010117065e8f7fc45b7e21cc67a67c06f674",
+  "items": [
+    {
+      "path": "qa/backend/2026-12-26-e2e-evidence-demo.log",
+      "type": "log",
+      "digest": "sha256:35312382ab65b7f4d8f1eda8fbba7d1f70841d04fa54836754e5511044d37a6e",
+      "bytes": 280,
+      "source": "agent",
+      "status": "ok",
+      "excerpt": "head: 28620b1dea62314292219550e0c1ecca61a391ee $ node --check scripts/e2e-evidence-demo.mjs exit_code: 0 $ node scripts/e2e-evidence-demo.mjs {\"name\":\"pubg-web-core\",\"version\":\"0.1.0\"} exit_code: 0"
+    },
+    {
+      "path": "qa/mobile/phase-joystick.png",
+      "type": "screenshot",
+      "digest": "sha256:7d186f386126da6e2dd2a0e992961c44dbc349c5efa699db5121a505d1d1746e",
+      "bytes": 123484,
+      "source": "agent",
+      "status": "ok"
+    },
+    {
+      "path": "qa/mobile/phase-load.png",
+      "type": "screenshot",
+      "digest": "sha256:7d7fa5f3b16574a03d7645456ee4ffec85f7f6c7e52e95d1451074acec59624f",
+      "bytes": 95796,
+      "source": "agent",
+      "status": "ok"
+    },
+    {
+      "path": "qa/mobile/phase-tap.png",
+      "type": "screenshot",
+      "digest": "sha256:4ee1007e6811465c70fa4b452312df2a5857b65a01a374e08c088a664391ef75",
+      "bytes": 148822,
+      "source": "agent",
+      "status": "ok"
+    },
+    {
+      "path": "qa/mobile/report.json",
+      "type": "report",
+      "digest": "sha256:81477e1e00332e0b9e53cb5bf22ab77d9e152ff4a755befa271a9ebbbed9c2e4",
+      "bytes": 3701,
+      "source": "smoke-script",
+      "status": "ok"
+    }
+  ]
+}
